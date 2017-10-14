@@ -1,0 +1,2 @@
+Welcome to the my-first-webpage wiki!
+![搜到的笑来老师照片](https://www.google.com/imgres?imgurl=http%3A%2F%2Fa3.att.hudong.com%2F70%2F87%2F20200000013920144052879522127_s.jpg&imgrefurl=http%3A%2F%2Fwww.baike.com%2Fwiki%2F%25E6%259D%258E%25E7%25AC%2591%25E6%259D%25A5&docid=FA0bf5aP3phGZM&tbnid=XeWIkNjOjhaCrM%3A&vet=10ahUKEwij4rDnvfDWAhVL12MKHcSNDZkQMwgmKAAwAA..i&w=250&h=250&bih=535&biw=928&q=%E6%9D%8E%E7%AC%91%E6%9D%A5&ved=0ahUKEwij4rDnvfDWAhVL12MKHcSNDZkQMwgmKAAwAA&iact=mrc&uact=8)
